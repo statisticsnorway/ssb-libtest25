@@ -1,6 +1,6 @@
 [project]
 name = "ssb-libtest25"
-version = "0.0.0"
+version = "0.0.1"
 description = "SSB Libtest25"
 authors = [{ name = "Carla Schenker", email = "csc@ssb.no" }]
 license = "MIT"
